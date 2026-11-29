@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-11-29T02:49:46.471Z</updated>
+    <updated>2026-11-29T11:31:26.285Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[「静止画音MAD晒しイベント」開催のお知らせ]]></title>
+        <id>https://note.com/zattosoundmad/n/n638ebb2b340e</id>
+        <link href="https://note.com/zattosoundmad/n/n638ebb2b340e"/>
+        <updated>2026-11-29T11:14:01.000Z</updated>
+        <summary type="html"><![CDATA[去年の夏に、大好評を博した"静止画音MAD晒しイベント"をまた見たいなと思い、12月勝手に開催したいと思います！
+参加要項
+続きをみる]]></summary>
+        <author>
+            <name>ざっと</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【リポグラム】ミヤの魔法]]></title>
+        <id>https://note.com/rainy_raincoat/n/n630cc6ff4766</id>
+        <link href="https://note.com/rainy_raincoat/n/n630cc6ff4766"/>
+        <updated>2026-11-29T10:33:32.000Z</updated>
+        <summary type="html"><![CDATA[この記事は上記の「アワダ祭」参加記事です。
+続きをみる]]></summary>
+        <author>
+            <name>雨天雨衣</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ムネオハウス@インターネット図鑑]]></title>
         <id>hatenablog://entry/14729835035345551859</id>
