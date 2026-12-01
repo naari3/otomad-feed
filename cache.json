@@ -4192,7 +4192,18 @@
       "title": "りりりうむ",
       "feedUrl": "https://note.com/nahcarika/rss",
       "siteUrl": "https://note.com/nahcarika",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://note.com/nahcarika/n/n4d8d92c3cf4d",
+          "author": null,
+          "description": "皆さんこんにちは！ＲＲＵＭです！\n今回は、今年買って良かったものをご紹介します！\n1位\n続きをみる",
+          "link": "https://note.com/nahcarika/n/n4d8d92c3cf4d",
+          "publishedOn": "2026-11-30T15:28:37.000Z",
+          "wordCount": 963,
+          "title": "2026年ベストバイ！",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/342983886/rectangle_large_type_2_71cfb40ea73fdb9e2d444416bdc086c6.jpeg?width=800"
+        }
+      ]
     },
     {
       "title": "なめたけ",
@@ -4654,18 +4665,7 @@
       "title": "瀬畑 黒",
       "feedUrl": "https://note.com/sehatakuro/rss",
       "siteUrl": "https://note.com/sehatakuro",
-      "articles": [
-        {
-          "id": "https://note.com/sehatakuro/n/n4d8443fd0376",
-          "author": null,
-          "description": "こんにちは\nこの記事は映像制作ゆる Advent Calendar 2025に参加しています\n今年で2年目の開催です\n続きをみる",
-          "link": "https://note.com/sehatakuro/n/n4d8443fd0376",
-          "publishedOn": "2025-12-01T00:21:50.000Z",
-          "wordCount": 2766,
-          "title": "ブラウン管・VHSデッキを買った話",
-          "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/539bf1ce76292f32fadd01e6c2c3ab2fe8861baf.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "セイロンティー",
@@ -5406,6 +5406,16 @@
       "siteUrl": "https://hiiragidono.blog.fc2.com/",
       "articles": [
         {
+          "id": "https://hiiragidono.blog.fc2.com/blog-entry-1441.html",
+          "author": "柊殿",
+          "description": "日付回ったら12月ってマジ？ 2026年もうすぐ終わる？マザイジマザイージピンボール年末気分にはちょい早い気もするけど、たぶん次の瞬間には年明けてるんだよなまあワイみたいな山頂ニートには関係ない話やしあさってにはミス・サンブリンガー実装のぜんれすぞーんぜろわちきは未だに悠真だの11号だの、時代遅れのキャラでインフレに抵抗しておりますがサンブリさんはカッコ良かったから引く事に決めたぜ雅さん以降の虚狩りは全員",
+          "link": "https://hiiragidono.blog.fc2.com/blog-entry-1441.html",
+          "publishedOn": "2026-11-30T13:50:01.000Z",
+          "wordCount": 605,
+          "title": "もう年末やん",
+          "imageUrl": null
+        },
+        {
           "id": "https://hiiragidono.blog.fc2.com/blog-entry-1440.html",
           "author": "柊殿",
           "description": "外出にネックウォーマーやらイヤーマフやらが必須になってきた今日この頃  荒波です朝晩は気温一ケタだからねしょうがないね我慢できず暖房までつけてしまいました最近ブルアカのメインストーリーをちまちま読み進めてましたが、ついに第2部まで全部読み終わってしまいました第2部に入ってからはメチャ面白くてガーッて読んじゃったオトギに釣られてこのゲーム始めたからFOX小隊メインの話があるってだけでも嬉しいんだけど2部から",
@@ -5923,16 +5933,6 @@
           "publishedOn": "2025-12-08T08:53:24.000Z",
           "wordCount": 582,
           "title": "part3だけみてない",
-          "imageUrl": null
-        },
-        {
-          "id": "https://hiiragidono.blog.fc2.com/blog-entry-1388.html",
-          "author": "柊殿",
-          "description": "卍最強卍撃破キャラダイアリンが実装されたぜんぜんぞーんぜろカッチンきすぎてログインする気力も失せてきたけどとりあえず引きました激変ノードでテストしてみたところ悠真青衣で3ブレイクかかった相手が2ブレイクでしにましたそして僕はゼンゼロをやめたタルコフがメンテで暇だからメインストーリーも終わらせたこちらはようやくマシな脚本になってきた感じがするとはいえサラにもうん学さん周りにも一切興味ないから楽しめては",
-          "link": "https://hiiragidono.blog.fc2.com/blog-entry-1388.html",
-          "publishedOn": "2025-12-01T09:10:08.000Z",
-          "wordCount": 579,
-          "title": "リンリンリンリン",
           "imageUrl": null
         }
       ]
