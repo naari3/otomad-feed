@@ -2,10 +2,131 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-02T15:27:21.019Z</updated>
+    <updated>2026-12-03T17:51:09.345Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[生成AIで同時視聴用の拡張機能を作ろう！]]></title>
+        <id>https://note.com/dou_akagane_cu/n/n588da2b935e1</id>
+        <link href="https://note.com/dou_akagane_cu/n/n588da2b935e1"/>
+        <updated>2026-12-03T15:51:27.000Z</updated>
+        <summary type="html"><![CDATA[※この記事は未完成です。近く更新されます。
+この記事は、ぽぽスポーツね Advent Calendar 2026に参加しています。
+続きをみる]]></summary>
+        <author>
+            <name>あかがね</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[音MADの感想の散文　1.ドナルドを信仰風化曲【ネイティブフェイス】]]></title>
+        <id>hatenablog://entry/14729835035335081733</id>
+        <link href="https://taket-a.hateblo.jp/entry/oip_01"/>
+        <updated>2026-12-03T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[1本の動画を挙げ、その感想を掘り下げたり、他動画の感想へ派生させたりします。
+ 
+今回はドナルドを信仰風化曲【ネイティブフェイス】
+www.nicovideo.jp
+
+ドナルドを信仰風化曲【ネイティブフェイス】
+改めて述べる必要もないような動画だけど、今見てもすごい。
+ 
+イントロ時の「ｽﾁｬﾁｬｽﾁｬﾁｬｽﾁｬ……」という異質な音合わせでまず引き込まれる。
+
+ドナルドであれば「ランランルー」や「アラー！」など多数の音合わせに適する素材があるにも関わらず、この「ｽﾁｬﾁｬｽﾁｬﾁｬｽﾁｬ……」という、どこの台詞から取っているかすら分からないような声で始まる
+ 
+ 
+音合わせという着眼点で見ると、この信仰風化曲の特異なメロディに映えるヘンな使い方が目立つ
+01:25～の「ドドドドドナルド……」とか
+
+この箇所を綺麗な音で取るという選択もできると思う
+でもヘンな所を切り取って音合わせしてる
+全く関連しないシーンの映像に合わせている
+違和感が面白につながっている
+ 
+ 
+画力の強い画面も多い
+
+
+
+どれも、音声に合った映像をそのまま出力するというよりは、一度咀嚼して「面白くなる画面」に転じている
+ 
+それが引き算によって引き立つ画面もあれば、Macのモニターに映すという捻りもあり、絶妙な構成で成り立っている
+常に引き算ではインパクトがないし、カオスな画面が続いたあとの引き算が一番パンチが強い
+ 
+ 
+「職人」の作る音MAD
+（あまりこういった表現は使いたくないが、）「職人」の作る音MADを今回はテーマとしたい。
+ 
+2008年に投稿された「ドナルドを信仰風化曲【ネイティブフェイス】」だが、2026年現在に見てもやはり面白いし、今でもたどり着けない境地にあると感じる。
+ 
+話は変わって、この前、銭湯の富士山の絵を描く職人の特集を見た。
+news.web.nhk
+「丸山さんの絵は非常に繊細で、特に青色の濃淡は色の移り変わりが絶妙でまねをするのは難しいです。
+塗料の硬さ・乾き具合の調整や、筆のタッチの加減は、長年の経験によって培われたもので、そこから生み出される奥行きのある大海原は、浴場をより開放的な空間へと変化させます」
+ここに「職人」の凄みを感じる。
+誰もが見ていて面白いものであり、シンプルでやっていることも理解できる。
+しかしながら、繊細で、まねをするのは難しい。
+ 
+これはやはり経験によって独自に培われたもので、例えば、高価なVSTでミックスが簡単になったり、時間を掛けたリリックモーションで映像が華やかになったり、そういう軸とは離れた凄さといえる。
+ここでは「職人」の作る音MADと形容したい。
+ 
+ 
+同じテーマで他の動画を見てみる。
+https://www.nicovideo.jp/watch/sm5538890
+
+「児童ポルノ」ってタイトルだからサムネ出ないじゃないですか　シャレになってない
+ 
+
+0:37～「赤いボタン押して」　
+曲のフレーズ的に上手くハマらないところを「赤いボﾀｵして」のように無理やりはめ込んでいるが、そこの違和感の無さがすごい
+聞き取れるか、上手くハマるか、というところがセリフ合わせで問われがちだけど、そのどちらでもないフレーズがグルーヴを生み出してるように感じる
+ 
+ 
+www.nicovideo.jp
+ 
+
+0:25～「服で拭くな」
+「ふくで」も「ふくな」も三連符にハマる良フレーズだけど、あえて「ふ」を削り、
+「くっでくっな」という音の置き方にしている
+こうすることでハネリズムが強化されてる
+ 
+ 
+www.nicovideo.jp
+www.nicochart.jp
+サビの音声が左右に分かれてそれぞれ別のリズムを刻む
+ 
+
+ばよえんベースと僕、アルバイト REMIXがなかったら多分今音楽やってない
+2017年6月9日
+
+
+ 
+ 
+www.nicovideo.jp
+独自性のある原曲の切り刻み方
+他のヒトデマンシリーズの中で見ても一線を画している
+音MADでしか成立し得ない音声
+ 
+ 
+ 
+おわりに
+今回はドナルドを信仰風化曲【ネイティブフェイス】に焦点を当てて、
+職人の作る音MADをテーマに、動画を見ていった。
+ 
+www.nicovideo.jp
+ 
+誰もが見ていて面白く、シンプルな編集である。
+でも、まねをするのは難しい。
+ 
+こうした視点で音MADを見てみるのもいかがだろうか。
+ 
+ 
+次回更新は12月10日（木）を予定しています。]]></summary>
+        <author>
+            <name>竹達アーカイブ通信</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【雑記】イサキ（R-18）]]></title>
         <id>hatenablog://entry/14729835035347640304</id>
@@ -8277,51 +8398,6 @@ www.nicovideo.jp
         <summary type="html"><![CDATA[音ｍａｄ作者がする...]]></summary>
         <author>
             <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[音MAD/YTPMVを作る時に意識してることとか便利なもの備忘録]]></title>
-        <id>https://note.com/leaf_62289/n/n894f9bbb7a3d</id>
-        <link href="https://note.com/leaf_62289/n/n894f9bbb7a3d"/>
-        <updated>2025-12-03T15:00:18.000Z</updated>
-        <summary type="html"><![CDATA[お疲れ様です、阿保草です
-当記事はYTPMVアドベントカレンダー2025に参加しています。
-      adventar.org  
-続きをみる]]></summary>
-        <author>
-            <name>阿保草</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Xで、「ショート動画は流石にガチで頭悪くなる」ってのが話題になってるが]]></title>
-        <id>https://anond.hatelabo.jp/20251203232753</id>
-        <link href="https://anond.hatelabo.jp/20251203232753"/>
-        <updated>2025-12-03T14:27:53.000Z</updated>
-        <summary type="html"><![CDATA[Xでショート動画とか...]]></summary>
-        <author>
-            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[https://anond.hatelabo.jp/20240614163428に対する共感と感想]]></title>
-        <id>https://anond.hatelabo.jp/20251203232113</id>
-        <link href="https://anond.hatelabo.jp/20251203232113"/>
-        <updated>2025-12-03T14:21:13.000Z</updated>
-        <summary type="html"><![CDATA[お前のお気持ち、め...]]></summary>
-        <author>
-            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[いまさら【月村手毬】5kgオーバーライド【瘦せるべき】を振り返る]]></title>
-        <id>https://note.com/takoo/n/nfcd88e74ce00</id>
-        <link href="https://note.com/takoo/n/nfcd88e74ce00"/>
-        <updated>2025-12-03T12:32:29.000Z</updated>
-        <summary type="html"><![CDATA[音MAD Advent Calendar 2025に参加している。
-      adventar.org  
-続きをみる]]></summary>
-        <author>
-            <name>たこーちき</name>
         </author>
     </entry>
     <entry>
