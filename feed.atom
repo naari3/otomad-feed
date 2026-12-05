@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-05T10:13:40.196Z</updated>
+    <updated>2026-12-05T19:05:41.117Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[おすすめのアーティストをご紹介！]]></title>
+        <id>https://note.com/nahcarika/n/n0497cf662312</id>
+        <link href="https://note.com/nahcarika/n/n0497cf662312"/>
+        <updated>2026-12-05T13:51:06.000Z</updated>
+        <summary type="html"><![CDATA[続きをみる]]></summary>
+        <author>
+            <name>りりりうむ</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【2026年12月-1】ノーコメもありや]]></title>
         <id>hatenablog://entry/14729835035348507672</id>
@@ -8377,17 +8387,6 @@ www.nicovideo.jp
         <summary type="html"><![CDATA[ドンキ行ったらバックトゥザフューチャーのエナドリ売ってて意味不明すぎて買っちゃった  荒波です200円したのに至って普通の王道系エナドリだった  まぁコラボ商品なんてそんなものか･･･どのへんがバックトゥザフューチャー要素だったのかは全く分からなかったバックトゥザフューチャーってタイプしづらすぎエナドリといえばこの前のブラックフライデーセールでAmazonのPBエナドリ箱買いした安かったし、シンプルな缶デザインにテ]]></summary>
         <author>
             <name>柊殿</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[風邪引いた時に書いた日記]]></title>
-        <id>https://note.com/banfuture9/n/n578321cb06d7</id>
-        <link href="https://note.com/banfuture9/n/n578321cb06d7"/>
-        <updated>2025-12-05T23:53:55.000Z</updated>
-        <summary type="html"><![CDATA[しんどいわ文字を書くのも
-続きをみる]]></summary>
-        <author>
-            <name>B</name>
         </author>
     </entry>
     <entry>
