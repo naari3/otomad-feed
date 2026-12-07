@@ -5002,6 +5002,16 @@
       "siteUrl": "https://note.com/tojiru",
       "articles": [
         {
+          "id": "https://note.com/tojiru/n/n3a5ffae9c2e7",
+          "author": null,
+          "description": "みなさんこんにちは！\n続きをみる",
+          "link": "https://note.com/tojiru/n/n3a5ffae9c2e7",
+          "publishedOn": "2026-12-07T15:00:06.000Z",
+          "wordCount": 1122,
+          "title": "あの星座はきっと",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/346016996/rectangle_large_type_2_588d85b7acb00884c593e8f87f83ff52.png?width=800"
+        },
+        {
           "id": "https://note.com/tojiru/n/n75601e2573a2",
           "author": null,
           "description": "ご無沙汰してます！とじーらです！\n↓の記事がめちゃくちゃ面白くて感化されたので真似しました！\n続きをみる",
@@ -5422,6 +5432,16 @@
       "feedUrl": "https://hiiragidono.blog.fc2.com/?xml",
       "siteUrl": "https://hiiragidono.blog.fc2.com/",
       "articles": [
+        {
+          "id": "https://hiiragidono.blog.fc2.com/blog-entry-1442.html",
+          "author": "柊殿",
+          "description": "スタレコラボがきたぜんぜんぜんせから僕は君を探し始めたゾーンゼロ公式ついったーで戦闘モーションみた瞬間電撃が走ったカフカさん、本実装は元旦だけどお試しで触りたい放題なのでありえん気持ちよさのモーションを堪能しまくった本当にありえない完成度だ  こんなものに触れたらガチャ回すしかなくなってしまう（元から引くつもりだけど）引かないやつはEDだ！ultモーションは原作に忠実ながら元々このゲームのキャラなんじゃ",
+          "link": "https://hiiragidono.blog.fc2.com/blog-entry-1442.html",
+          "publishedOn": "2026-12-07T14:49:39.000Z",
+          "wordCount": 604,
+          "title": "過負荷",
+          "imageUrl": null
+        },
         {
           "id": "https://hiiragidono.blog.fc2.com/blog-entry-1441.html",
           "author": "柊殿",
@@ -5940,16 +5960,6 @@
           "publishedOn": "2025-12-15T11:19:31.000Z",
           "wordCount": 583,
           "title": "今年もやってくる",
-          "imageUrl": null
-        },
-        {
-          "id": "https://hiiragidono.blog.fc2.com/blog-entry-1389.html",
-          "author": "柊殿",
-          "description": "ドンキ行ったらバックトゥザフューチャーのエナドリ売ってて意味不明すぎて買っちゃった  荒波です200円したのに至って普通の王道系エナドリだった  まぁコラボ商品なんてそんなものか･･･どのへんがバックトゥザフューチャー要素だったのかは全く分からなかったバックトゥザフューチャーってタイプしづらすぎエナドリといえばこの前のブラックフライデーセールでAmazonのPBエナドリ箱買いした安かったし、シンプルな缶デザインにテ",
-          "link": "https://hiiragidono.blog.fc2.com/blog-entry-1389.html",
-          "publishedOn": "2025-12-08T08:53:24.000Z",
-          "wordCount": 582,
-          "title": "part3だけみてない",
           "imageUrl": null
         }
       ]
