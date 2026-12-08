@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-08T09:54:51.363Z</updated>
+    <updated>2026-12-08T21:45:59.258Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[片道3248円で大阪・名古屋⇔富山を移動する方法 (学生向け)]]></title>
+        <id>https://note.com/tanbatu/n/ne142a4fb3448</id>
+        <link href="https://note.com/tanbatu/n/ne142a4fb3448"/>
+        <updated>2026-12-08T16:12:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「ぽぽスポーツね Advent Calendar 2026」9日目の記事です。
+      adventar.org  
+続きをみる]]></summary>
+        <author>
+            <name>丹波津</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[音MADで何を魅せるか@MovieNote]]></title>
+        <id>hatenablog://entry/14729835035352089068</id>
+        <link href="https://underdefinition.hatenadiary.jp/entry/20261208/p1"/>
+        <updated>2026-12-08T14:59:01.000Z</updated>
+        <summary type="html"><![CDATA[MovieNote — 作るための映像論
+「映像を作る人が作りながら読むための理論書」として、個人の方が運営しているサイト。網羅的な内容の中、応用編の一つとして所謂「音MAD」の作り方について解説する項目があり、その冒頭でムネオハウスへの言及が見られました。
+音MADの成り立ち
+
+「MAD」という呼び名は、カセットテープの録音をつなぎ合わせて別の意味に聞こえるようにした「MADテープ」に由来するとされる。素材を切り貼りして新しい意味を作る遊びは、ネットより前からあった。
+
+音を曲に合わせる今の形の原型は、2000年代前半の2ちゃんねるやFlashの時代に現れた。2002年ごろの「ムネオハウス」が現存する最古の音MADとされることがあるが、それより前の作品を候補に挙げる調査もあり、どれが最初かは定まっていない。
+
+(後略)
+音MADで何を魅せるか（8E.1）｜MovieNote — 作るための映像論
+見出しの立て方等から生成AIを活用して作られているなという印象を持ちました。
+プライバシーポリシー｜MovieNote — 作るための映像論
+なお、正確な公開日時は不明ですが、プライバシーポリシーの制定日が2026年12月7日となっているので、ページ全てがここ1、2日で世に出たものと思われます。]]></summary>
+        <author>
+            <name>muneo house information</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[あの星座はきっと]]></title>
         <id>https://note.com/tojiru/n/n3a5ffae9c2e7</id>
@@ -8388,16 +8422,6 @@ www.nicovideo.jp
 続きをみる]]></summary>
         <author>
             <name>こち横</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2025年替え歌拓也の現在地まとめ]]></title>
-        <id>https://anond.hatelabo.jp/20251209131704</id>
-        <link href="https://anond.hatelabo.jp/20251209131704"/>
-        <updated>2025-12-09T04:17:04.000Z</updated>
-        <summary type="html"><![CDATA[ニコニコ例のアレカ...]]></summary>
-        <author>
-            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
         </author>
     </entry>
     <entry>
