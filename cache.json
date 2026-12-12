@@ -173,21 +173,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/8910b1ad85787efa0ec254f7a1a5f17843885c23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251225%2F20251225194942.png"
-        },
-        {
-          "id": "hatenablog://entry/6801883189104447863",
-          "author": null,
-          "description": "映像制作ゆる Advent Calendar 2025 の13日目の記事です。\nい\n\nAfter EffectsはCC2019から、エクスプレッションのエンジンを従来のExtendScriptのエンジンからモダンなJavaSriptのエンジン(Windows版はV8)へ切り替えられるようになった。そこら辺の話をメインに、エクスプレッションに関して書いていく。\nExtendScriptの話\nExtendScriptはES3をベースにしているが、独自拡張も多い*1。代表例としてE4X*2があげられる。\nvar xml = <root><a foo=\"bar\">1</a><b>2</b></root>;\nxml.a.@foo; // bar\n\n\n\nこんな感じで、JSX*3のようにXMLを扱える代物である。おそらくFlashのAction Script 3.0でES4の要素を取り入れたので*4、それが回り回ってExtendScriptにも取り入れられたものだと思われる。\nエクスプレッションに関わってくる話だと、演算子のオーバーロード*5がある。\nfunction V(x, y) {\n    this.x = x;\n    this.y = y;\n}\n\nV.prototype[\"+\"] = function (v) {\n    return new V(this.x + v.x, this.y + v.y);\n}\n\nvar v = new V(3, 4);\nvar w = new V(4, 5);\nv + w; // => new V(7, 9)\n\n\n\nのような感じで、演算子の挙動を変えられることが出来て便利である。この仕組みはAEで多分に利用されており、Objectの演算子があらかじめオーバロードされている。\nそのおかげで、\n2 * [3, 4, 5]; // => [6, 8, …",
-          "link": "https://atarabi.hateblo.jp/entry/2025/12/13/005629",
-          "publishedOn": "2025-12-12T15:56:29.000Z",
-          "wordCount": 690,
-          "title": "After Effectsのエクスプレッションの四方山。",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/13208692334729894112/6801883189104447863/1765554989",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/13208692334729894112/6801883189104447863/1765554989"
         }
       ]
     },
@@ -1954,6 +1939,21 @@
       "feedUrl": "https://underdefinition.hatenadiary.jp/rss",
       "siteUrl": "https://underdefinition.hatenadiary.jp/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035353713669",
+          "author": null,
+          "description": "えむくろ＠C109 12/30水【南1-n37a】 (@MimicXrow) / X (作者)\n懐古組曲ニコノマエ【ニコニコ20周年前夜祭メドレー】 - ニコニコ動画\nニコニコ動画20周年の節目に合わせて作られた「ニコニコ紀元前でインターネット老人会なメドレー」。12分46秒頃から「Muru-CORE」(1st-10)がちょっとだけ使われていました。",
+          "link": "https://underdefinition.hatenadiary.jp/entry/20261211/p1",
+          "publishedOn": "2026-12-11T14:59:01.000Z",
+          "wordCount": 940,
+          "title": "懐古組曲ニコノマエ【ニコニコ20周年前夜祭メドレー】",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/0af5580b3290156ed548acee0f9a753c3846746c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fu%2Funderdefinition%2F20261212%2F20261212094713.webp",
+            "type": "image/webp",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/0af5580b3290156ed548acee0f9a753c3846746c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fu%2Funderdefinition%2F20261212%2F20261212094713.webp"
+        },
         {
           "id": "hatenablog://entry/14729835035352089068",
           "author": null,
@@ -4610,26 +4610,6 @@
           "wordCount": 1225,
           "title": "【リポグラム】ミヤの魔法",
           "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/a4f947e39973ede886fc3165fad2bb7602f4fd5a.png"
-        },
-        {
-          "id": "https://note.com/rainy_raincoat/n/n33c799d484c7",
-          "author": null,
-          "description": "餡と部室に生徒\n続きをみる",
-          "link": "https://note.com/rainy_raincoat/n/n33c799d484c7",
-          "publishedOn": "2025-12-12T15:00:52.000Z",
-          "wordCount": 3422,
-          "title": "餡と部室に生徒【リポグラム】",
-          "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/6544028c4324579cd75685b99f161ad683eb1de9.png"
-        },
-        {
-          "id": "https://note.com/rainy_raincoat/n/n1fd5cb58a43f",
-          "author": null,
-          "description": "この記事はピーコロンの『言葉遊び Advent Calendar 2025』参加記事です。\n　どーも雨天雨衣です。最近は「魔法少女ノ魔女裁判」とか「グノーシア」をクリアしました。メンタルがどっかにぶっ飛ぶ！　超たのしい。\n　あと日頃は無意識に無意識な五七五を探したりポリバケツ語を探したりしています。今年度は全体的に不調です。\n続きをみる",
-          "link": "https://note.com/rainy_raincoat/n/n1fd5cb58a43f",
-          "publishedOn": "2025-12-12T15:00:30.000Z",
-          "wordCount": 2770,
-          "title": "「残像に口紅を」の真似を書いた",
-          "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/5800c2577c3e35552092dfa69c9155a70f804b2e.png"
         }
       ]
     },
