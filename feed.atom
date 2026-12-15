@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-14T09:22:39.409Z</updated>
+    <updated>2026-12-15T07:20:43.460Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[このさけのみが]]></title>
+        <id>https://hiiragidono.blog.fc2.com/blog-entry-1443.html</id>
+        <link href="https://hiiragidono.blog.fc2.com/blog-entry-1443.html"/>
+        <updated>2026-12-14T12:45:22.000Z</updated>
+        <summary type="html"><![CDATA[発売前から話題沸騰のなんとかかんとかショットトリックﾋﾟｷｺﾞｽだかﾋﾟｭｺﾞｼｮﾘだか  わちきも楽しませてもらっておりますいつもの事ながらプレーに集中しててスクショがこれしかないずっと気持ちいいアニメーションが流れ続けるたまらんゲームですファムトリックのカットインすげえかっこよくて好きカスみたいなトリック引いて詰むのきらい  どんなにがんばっても死ぬときは死ぬのがこういうゲームの醍醐味ですねトリックの内容全然読]]></summary>
+        <author>
+            <name>柊殿</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261213]]></title>
         <id>https://note.com/banfuture9/n/n7a2e94d4fb4d</id>
@@ -8490,29 +8500,6 @@ www.nicovideo.jp
 続きをみる]]></summary>
         <author>
             <name>とッくん@マリ●ペデ●ア管理人</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一つの記事に目次たくさんあったらうざい説]]></title>
-        <id>https://note.com/tojiru/n/n954ab4eb244e</id>
-        <link href="https://note.com/tojiru/n/n954ab4eb244e"/>
-        <updated>2025-12-15T15:00:34.000Z</updated>
-        <summary type="html"><![CDATA[この記事はゆーきゃん Advent Calendar 2025に参加しています！
-
-
-続きをみる]]></summary>
-        <author>
-            <name>とじーら</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[今年もやってくる]]></title>
-        <id>https://hiiragidono.blog.fc2.com/blog-entry-1390.html</id>
-        <link href="https://hiiragidono.blog.fc2.com/blog-entry-1390.html"/>
-        <updated>2025-12-15T11:19:31.000Z</updated>
-        <summary type="html"><![CDATA[気付けばもうすぐ年末  荒波ですなんか謎に気温上がるらしいね  あったかい冬なら仲良くなれそうな気がする今はバチバチ喧嘩してるちまちまやってる保険フリマ縛りタルコフもカッパが目の前に見えて参りましたカルトからしか出ないキーカードと、リザーブの医療部屋の鍵2つが（フリマなしだと）結構鬼門なんだけどそちらはアッサリ出てくれた他のタスク鍵もぼちぼち出てくれて助かりますわそんな中完全にノーマークだったガンスミ]]></summary>
-        <author>
-            <name>柊殿</name>
         </author>
     </entry>
     <entry>
