@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-16T03:29:12.716Z</updated>
+    <updated>2026-12-16T15:05:36.343Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[未経験から誰でもエンジニアになる方法 2027]]></title>
+        <id>https://note.com/nahcarika/n/na46a5ee73c4b</id>
+        <link href="https://note.com/nahcarika/n/na46a5ee73c4b"/>
+        <updated>2026-12-16T12:26:16.000Z</updated>
+        <summary type="html"><![CDATA[1. AIでアプリを作る
+まあこのあたりは色々考えながらやってください。ネットで受かるためのポートフォリオみたいなSlopがたくさんあると思うんでそれ見て色々考えて
+続きをみる]]></summary>
+        <author>
+            <name>りりりうむ</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261215]]></title>
         <id>https://note.com/banfuture9/n/nc14214f3bb2d</id>
