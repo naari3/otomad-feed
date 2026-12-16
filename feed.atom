@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-16T15:05:36.343Z</updated>
+    <updated>2026-12-16T22:54:44.992Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[今年一番美味しかったラーメンを発表]]></title>
+        <id>https://note.com/tojiru/n/n8926113ead00</id>
+        <link href="https://note.com/tojiru/n/n8926113ead00"/>
+        <updated>2026-12-16T15:12:19.000Z</updated>
+        <summary type="html"><![CDATA[続きをみる]]></summary>
+        <author>
+            <name>とじーら</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[未経験から誰でもエンジニアになる方法 2027]]></title>
         <id>https://note.com/nahcarika/n/na46a5ee73c4b</id>
