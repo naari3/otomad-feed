@@ -2298,21 +2298,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/823a2891b94710c4dcca5bd14bd86f430adea751/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fu%2Funderdefinition%2F20260114%2F20260114185951.jpg"
-        },
-        {
-          "id": "hatenablog://entry/17179246901344715818",
-          "author": null,
-          "description": "ニュトーイ｜note\nはじめに\n　今年4月にYoutuberぐんぴぃ氏のチャンネルで投稿された動画「音MADの歴史を専門家と紐解く！！」は、衝撃的な出来事として多くの音MADファンの心に残ったことだろう。これは音MADの歴史を深く知ろうとする人々の心に火をつける起爆剤となり、筆者もその一人である。過去に音MADのルーツについて著述していた経緯などから、ニコニコ動画以前の音MADに繋がる「音MAD前史」を探るためにDiscord鯖を立ち上げさせてもらった。各界の有志から頼もしい助力をいただいて、今まで知られていなかった発見が相次ぎ、実に刺激的な探求が進んだと思っている。今回は、その中間報告としてニコニコ動画登場の前夜にあたる「２ちゃんねる時代」、2000年代初頭から2006年頃までをテーマに、新たに更新された知見を報告していきたい。\n音MAD前史中間報告　～２ちゃんねる時代の音MAD～｜ニュトーイ\nという趣旨の投稿。テーマの都合上、だいたいどの節でもムネオハウスが言及されています。\n備考\n記事投稿日: 2026年1月16日",
-          "link": "https://underdefinition.hatenadiary.jp/entry/20251216/p1",
-          "publishedOn": "2025-12-16T14:59:01.000Z",
-          "wordCount": 946,
-          "title": "音MAD前史中間報告　～２ちゃんねる時代の音MAD～@ニュトーイ｜note",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/08cf98fda56e5ae6f3676d74de9a4f10c48efc80/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F236800778%2Frectangle_large_type_2_df975e05acc6201feafb90a9bbeee83c.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/08cf98fda56e5ae6f3676d74de9a4f10c48efc80/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F236800778%2Frectangle_large_type_2_df975e05acc6201feafb90a9bbeee83c.png"
         }
       ]
     },
@@ -2478,6 +2463,16 @@
       "feedUrl": "https://note.com/banfuture9/rss",
       "siteUrl": "https://note.com/banfuture9",
       "articles": [
+        {
+          "id": "https://note.com/banfuture9/n/nc14214f3bb2d",
+          "author": null,
+          "description": "・普通に一日飛ばした。\n・Museのスペースで自分用のなんでもアプリを作っているXのポストをいくつか見かけたので、試しにやってみたところ、結構良い感じのものが作れてしまって面白い。\n続きをみる",
+          "link": "https://note.com/banfuture9/n/nc14214f3bb2d",
+          "publishedOn": "2026-12-15T17:05:09.000Z",
+          "wordCount": 427,
+          "title": "261215",
+          "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/9111dc1d99caefd55e8e064a795731430a78ca21.png"
+        },
         {
           "id": "https://note.com/banfuture9/n/n7a2e94d4fb4d",
           "author": null,
@@ -4547,16 +4542,6 @@
           "wordCount": 2394,
           "title": "スーパードングリが好きすぎる話",
           "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/a047d5d85473895bbdbf855b84dcdd2c0525c7b7.png"
-        },
-        {
-          "id": "https://note.com/nototote/n/n90fa2fafa856",
-          "author": null,
-          "description": "これの話をします。\n自分のパートの話しかしません！参加者なんだからそりゃそうだろという感じ。\n続きをみる",
-          "link": "https://note.com/nototote/n/n90fa2fafa856",
-          "publishedOn": "2025-12-16T00:50:42.000Z",
-          "wordCount": 2499,
-          "title": "ダンロボ合作を今更振り返る",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/236660258/rectangle_large_type_2_87978f992646ed7c2e8219b6764170ed.png?width=800"
         }
       ]
     },
