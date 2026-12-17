@@ -2,10 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-17T10:46:33.822Z</updated>
+    <updated>2026-12-17T17:03:52.237Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[自己流人力ボカロ(ラクしたいひと向け)]]></title>
+        <id>hatenablog://entry/14729835035355478444</id>
+        <link href="https://ruiji.hatenablog.jp/entry/20261218/1797521355"/>
+        <updated>2026-12-17T15:29:15.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。クリーチャーです。
+タイトルにもある通り、音MADの人力VOCALOID(以下、人力(ボカロ))の話です。
+ 
+いやお前人力やるイメージないだろ！！
+…そうですね、パッと思いつく範囲で4回しかしてないですね。(短いやつ含めるともっとあるかもしらんけど)
+でも、他の人力ボカロのやり方の記事では見ないようなことをやっている……かも！？
+この記事では、ぼくが人力ボカロの音声を作るにあたって、そこそこに作業をラクにするためにやっていること+αをまとめました。
+ものによっては、他の人が書かれた記事で解説されていることもあるかもしれません。
+ぼく自身そういう記事を軽く目にして技術を取り入れた部分もあると思います。
+人力が上手くなる方法は特に書いてない(かも)です！
+ここに書いてあることが何か制作の助けになればうれしいです。
+ 
+この記事は音MAD Advent Calendar 2026に参加しています。
+ adventar.org
+ 
+
+    
+音素切りが面倒なので、切らない
+①音声を用意する
+②シートに音声の内容(歌/セリフ)を書き起こす
+③音素を書き起こす
+④音程を書き出す
+歌わせるときには、文字通りにしすぎない
+子音の扱い方について
+母音が連続する場合、同じものを素材から取ってくる
+ 
+音素切りが面倒なので、切らない
+人力ボカロのクオリティを上げるなら、元の音声を音素ごとに区切ったほうがいい！
+……と、ぼくは思っていますが、
+めんどくせえよなあ！？！！？
+ 
+実際使用頻度が高かったり素材が少ない場合には有効な方法なんですが、そうでない場合にはこんな作業やってられないですよね。
+そこで、ぼくはパソコンに入っている『あるもの』を使うことで、これに近い作業を実現しています。
+それは……これ！
+
+
+▲伊東家の食卓っぽく書いたけどダルすぎる。
+いや、べつにExcelじゃなく…]]></summary>
+        <author>
+            <name>ブログ3</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[音MADの感想の散文　3.【寸劇】おビンタゲームで本領発揮するVTuber]]></title>
         <id>hatenablog://entry/14729835035342915205</id>
