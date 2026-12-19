@@ -2509,6 +2509,16 @@
       "siteUrl": "https://note.com/banfuture9",
       "articles": [
         {
+          "id": "https://note.com/banfuture9/n/nd491ef353b09",
+          "author": null,
+          "description": "・前半休で役所関係の用事を済ませる。意外と時間が掛かって疲れた。\n・ 午後から出社したがやることがすんなり終わったのでちょうど定時の半分の労働時間で帰れた。まさに半休でありがたい。それはそれとしてMuseに色々注文を付けたりしていて寝不足だったのでむちゃくちゃ疲労感がある一日だった。会社で会議の録画聞いてたら寝落ちしてたし。\n続きをみる",
+          "link": "https://note.com/banfuture9/n/nd491ef353b09",
+          "publishedOn": "2026-12-19T01:07:18.000Z",
+          "wordCount": 679,
+          "title": "261218",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/351968532/rectangle_large_type_2_8e4c9cca228d0bddbde6c0f350522a82.png?width=800"
+        },
+        {
           "id": "https://note.com/banfuture9/n/n5aad7f94fd0a",
           "author": null,
           "description": "・MuseにVirtualBox経由でCodexを触らせて成果物を取り込むような環境を作ってみたが、気持ちとしては6割くらいの完成度に落ち着いてしまった。こうなると破壊的な変更をさせた方がけっこう良くなったりするんだよな。まあそれは新しいものが出てくるからというだけだと思うが。モデル選択もできるようにしてみた。スマホからMuseに適当に指示してプロンプト広げてもらってCodex CLIに投げる的なことがしたかったが、もっと良いソリューションがあると直感が告げている。しかしまあスマホでピッと作ってみてと言ってスマホで触れるものを作ってくれ、かつ一つのアプリに簡単に組み込めるのは面白い。Museの勝因にスペースの存在は大きいだろう。\n・バイブコーディングの面白みをようやく享受している。遅いな。\n続きをみる",
@@ -2984,16 +2994,6 @@
           "wordCount": 3903,
           "title": "見た2025年秋アニメ",
           "imageUrl": "https://assets.st-note.com/production/uploads/images/239514421/rectangle_large_type_2_fb4ca663141690621458868d7a19caa0.png?width=800"
-        },
-        {
-          "id": "https://note.com/binetsu0904/n/na6d52c856a48",
-          "author": null,
-          "description": "この記事は音MAD Advent Calendar 2025に参加しています。\n      adventar.org  \n続きをみる",
-          "link": "https://note.com/binetsu0904/n/na6d52c856a48",
-          "publishedOn": "2025-12-19T12:06:57.000Z",
-          "wordCount": 3948,
-          "title": "2025年の音MAD活動振り返り",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/236373968/rectangle_large_type_2_125e46a0fb051255192e1b611b35e03f.png?width=800"
         }
       ]
     },

@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-18T23:21:34.781Z</updated>
+    <updated>2026-12-19T03:56:34.122Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[261218]]></title>
+        <id>https://note.com/banfuture9/n/nd491ef353b09</id>
+        <link href="https://note.com/banfuture9/n/nd491ef353b09"/>
+        <updated>2026-12-19T01:07:18.000Z</updated>
+        <summary type="html"><![CDATA[・前半休で役所関係の用事を済ませる。意外と時間が掛かって疲れた。
+・ 午後から出社したがやることがすんなり終わったのでちょうど定時の半分の労働時間で帰れた。まさに半休でありがたい。それはそれとしてMuseに色々注文を付けたりしていて寝不足だったのでむちゃくちゃ疲労感がある一日だった。会社で会議の録画聞いてたら寝落ちしてたし。
+続きをみる]]></summary>
+        <author>
+            <name>B</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[伝説のムネオハウスとは何だったのか？疑惑の真相と友好の家の現在]]></title>
         <id>hatenablog://entry/14729835035353585892</id>
@@ -8620,18 +8632,6 @@ The post yt－dlpラッパー「Stacher」の使い方 first appeared on YTPMV.i
 続きをみる]]></summary>
         <author>
             <name>かっぱ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2025年の音MAD活動振り返り]]></title>
-        <id>https://note.com/binetsu0904/n/na6d52c856a48</id>
-        <link href="https://note.com/binetsu0904/n/na6d52c856a48"/>
-        <updated>2025-12-19T12:06:57.000Z</updated>
-        <summary type="html"><![CDATA[この記事は音MAD Advent Calendar 2025に参加しています。
-      adventar.org  
-続きをみる]]></summary>
-        <author>
-            <name>微熱</name>
         </author>
     </entry>
     <entry>
