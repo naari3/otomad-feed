@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-19T15:22:08.313Z</updated>
+    <updated>2026-12-19T19:30:50.783Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[HKKNほんへ実況盛り上がった瞬間ランキング]]></title>
+        <id>https://note.com/tanbatu/n/n54b66c0e8554</id>
+        <link href="https://note.com/tanbatu/n/n54b66c0e8554"/>
+        <updated>2026-12-19T15:48:21.000Z</updated>
+        <summary type="html"><![CDATA[身内ノリ注意
+ヒカキン本編を3年くらい実況してる某ディスコードサーバー某チャンネルの集計をしました。
+      adventar.org  
+続きをみる]]></summary>
+        <author>
+            <name>丹波津</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261218]]></title>
         <id>https://note.com/banfuture9/n/nd491ef353b09</id>
