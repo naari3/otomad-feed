@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-20T01:40:57.437Z</updated>
+    <updated>2026-12-20T07:38:03.168Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[261219]]></title>
+        <id>https://note.com/banfuture9/n/n98fc65476bd2</id>
+        <link href="https://note.com/banfuture9/n/n98fc65476bd2"/>
+        <updated>2026-12-20T03:50:23.000Z</updated>
+        <summary type="html"><![CDATA[・Museを使役していたら午前3時になって気絶した。起きたら雪が降っていた。
+・昨日は結構何もしない系の休日で、本来わたしが過ごしたい休日はこういうものだなと思った。出かけたくないし、何かしたいわけでもないし、家にただいるのが好きである。
+続きをみる]]></summary>
+        <author>
+            <name>B</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[HKKNほんへ実況盛り上がった瞬間ランキング]]></title>
         <id>https://note.com/tanbatu/n/n54b66c0e8554</id>
