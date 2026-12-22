@@ -2,10 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-22T10:00:58.686Z</updated>
+    <updated>2026-12-22T17:29:37.641Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[「神っぽいな」のパースペクティブ――二次創作としての音MADから――]]></title>
+        <id>hatenablog://entry/14729835035358475764</id>
+        <link href="https://lixy.hatenablog.com/entry/2026/12/22/%E3%80%8C%E7%A5%9E%E3%81%A3%E3%81%BD%E3%81%84%E3%81%AA%E3%80%8D%E3%81%AE%E3%83%91%E3%83%BC%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E2%80%95%E2%80%95%E4%BA%8C%E6%AC%A1%E5%89%B5%E4%BD%9C"/>
+        <updated>2026-12-22T10:20:19.000Z</updated>
+        <summary type="html"><![CDATA[本稿は、highlandさん主催のボカロ合同誌『ボーカロイド文化の現在地２』に掲載していただいたものを、承諾を得て個人ブログ用に再掲したものとなります。また、合同誌への掲載にあたり、highlandさんに校正を担当していただきました。あらためて、この場を借りてお礼申し上げます。
+(以下本文)
+はじめに
+　2007年にVOCALOID2 初音ミクがリリースされ、ニコニコ動画を起点に「ボカロ」文化が確立していくのに並行して 、同じくニコニコ動画に発生し独自の進化を遂げていった「音MAD」という動画ジャンルがある。
+　音MADとは、サンプリングした音源である「素材」（多くの場合、アニメキャラクターの声や特徴的なCMのフレーズなど）によって既存の楽曲を再編集した動画や音楽、あるいは手法そのものを指す。映像、音声共に制作過程で原作のフッテージを流用するため、著作権の侵害にあたるという問題がありつつも、現行の制度において著作権法は親告罪であり、既存の作品をどうするかといった裁量は完全に権利者に委ねられている。そのため、楽曲や素材によって扱いは様々であるが、訴訟コストの大きさなどから過度に原作のイメージを毀損しない限りは黙認される傾向にある。
+　また、昨今は名誉毀損や悪ふざけが目的の、いわゆる「ネタ」、「ミーム」という志向から切り離されたファンメイドムービーとしての音MADが見られたり*1、音MADを作ることを権利者が想定、称揚した上でコンテンツやCMが展開されるようなケースも散見される。もちろん、依然として権利的にはグレーな文化であり、音MADへの使用を一切許容しない権利者が一定数いるのもまた事実であるが、文化としての「音MAD」は、時代と共に大きく姿を変えてきたのである。
+　さて、ここまでの概観では、ボカロと音MADの間に特筆すべき結びつきはないように思えるかもしれない。しかし、ニコ…]]></summary>
+        <author>
+            <name>空回り</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261221]]></title>
         <id>https://note.com/banfuture9/n/nfc47b86c82ec</id>
@@ -8562,18 +8578,6 @@ WinかつCUDA環境で、GPUを用いた処理が出来るようになってい�
 続きをみる]]></summary>
         <author>
             <name>とッくん@マリ●ペデ●ア管理人</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[フォルマント維持をReaPitchでやる]]></title>
-        <id>https://note.com/54654658/n/n579692c5b815</id>
-        <link href="https://note.com/54654658/n/n579692c5b815"/>
-        <updated>2025-12-22T22:54:46.000Z</updated>
-        <summary type="html"><![CDATA[当記事はYTPMVアドベントカレンダー2025に参加しています。
-      adventar.org  
-続きをみる]]></summary>
-        <author>
-            <name>きゅう</name>
         </author>
     </entry>
     <entry>
