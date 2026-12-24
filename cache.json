@@ -4205,7 +4205,18 @@
       "title": "かっぱ",
       "feedUrl": "https://note.com/klunakapa/rss",
       "siteUrl": "https://note.com/klunakapa",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://note.com/klunakapa/n/n2ed76d803f61",
+          "author": null,
+          "description": "このnoteは音MAD Advent Calendar 2026に参加していますけども、\n      adventar.org  \n続きをみる",
+          "link": "https://note.com/klunakapa/n/n2ed76d803f61",
+          "publishedOn": "2026-12-24T12:06:21.000Z",
+          "wordCount": 687,
+          "title": "合作を助けるをやめよう",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/355005163/rectangle_large_type_2_4f88f528e16b1280258091e50d9e9cd6.png?width=800"
+        }
+      ]
     },
     {
       "title": "こち横",
@@ -6072,6 +6083,16 @@
       "feedUrl": "https://anond.hatelabo.jp/keyword/%E9%9F%B3MAD?mode=rss",
       "siteUrl": "https://anond.hatelabo.jp/keyword/%E9%9F%B3MAD",
       "articles": [
+        {
+          "id": "https://anond.hatelabo.jp/20261224170346",
+          "author": null,
+          "description": "これ後半夏夜のおっさ...",
+          "link": "https://anond.hatelabo.jp/20261224170346",
+          "publishedOn": "2026-12-24T08:03:47.000Z",
+          "wordCount": 234,
+          "title": "音madの後半から淫夢の音madになるやつ",
+          "imageUrl": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif"
+        },
         {
           "id": "https://anond.hatelabo.jp/20261209144713",
           "author": null,

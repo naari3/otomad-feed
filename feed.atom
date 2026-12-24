@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-24T04:57:30.460Z</updated>
+    <updated>2026-12-24T12:11:21.262Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[合作を助けるをやめよう]]></title>
+        <id>https://note.com/klunakapa/n/n2ed76d803f61</id>
+        <link href="https://note.com/klunakapa/n/n2ed76d803f61"/>
+        <updated>2026-12-24T12:06:21.000Z</updated>
+        <summary type="html"><![CDATA[このnoteは音MAD Advent Calendar 2026に参加していますけども、
+      adventar.org  
+続きをみる]]></summary>
+        <author>
+            <name>かっぱ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[音madの後半から淫夢の音madになるやつ]]></title>
+        <id>https://anond.hatelabo.jp/20261224170346</id>
+        <link href="https://anond.hatelabo.jp/20261224170346"/>
+        <updated>2026-12-24T08:03:47.000Z</updated>
+        <summary type="html"><![CDATA[これ後半夏夜のおっさ...]]></summary>
+        <author>
+            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261223]]></title>
         <id>https://note.com/banfuture9/n/ne675315ed22f</id>
