@@ -158,21 +158,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/baebe3154b76627ab2dfc93e13a66c77c1941b5e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251231%2F20251231233123.png"
-        },
-        {
-          "id": "hatenablog://entry/17179246901331383688",
-          "author": null,
-          "description": "キリスト降誕おめでとうございます。\n \n映像制作ゆる Advent Calendar 2025の25日目の記事です。\n\n\n\n惰眠を貪っていたら、上記記事から１年経ってしまっていた。遅ればせながら、自分なりの回答として以下を提示したい。\n\n\n分解\n\n2色3色のみならず、大量の色を指定出来るようにした。また、色数と何分割するかは独立した話であるので、分割数を別途変えられるようにした。\n\n\n色の指定に自由度に幅が出ると、複雑なグラデーションも構成出来るので表現に幅が出る。\n\n合成\n\n一般的な加算による合成だけでなく、比較明による合成も出来るようにした。\n\n分割数を増やしつつ元の色調を維持しようとする場合*1、加算による合成だと、一つ一つの重みの寄与が小さくなるため、指定した色に比べ暗くなってしまう。\n\n\n一方、比較明だと指定した色を維持しやすい。\n\n\nAdditional Colorというパラメータも追加した。一見摩訶不思議なパラメータであるが、\n\n比較明において、このように比較的暗い色を指定してNormalizeさせると、指定した色よりどうしても明るくなってしまう。\n\nそこで、Additional Colorで白色を追加することで、色補正のしわ寄せをその白色だけに押し付けることができ、指定色をそのまま出すことが出来る。\n\nパワー\n色収差の掛かり方を調整するために冪函数を用いている。\n\n指数であるpを増やしていくと、中心部にはあまり掛からず周辺部で急に掛かるようになる。\n\n\n入力値を0から1の範囲に正規化するために、以前は、画面中心から各画素までの距離を、中心から四隅までの距離で割った比率を用いていたが、Centerというパラメータで中心を移動させることが出来るという特性上、扱いが難しい部分があった*2。そこで、正規化の基準となる距離をOuter Radiusというパラメータで指定できるようにした*3。\n\nGPU\n\nWinかつCUDA環境で、GPUを用いた処理が出来るようになっている。CPUとGPUでは得意なアルゴリズムが異なるので、出力結果が異なる場合がある。その点はご了承ください。\n*1:SapphireだとWhite Balance、自分の場合はNormalizeという語を使うことが多い\n*2:xを[0,1]でクランプしていなかったので、変化が急峻になりすぎた\n*3:デフォルト値は、中心から四隅までの距離の 150%",
-          "link": "https://atarabi.hateblo.jp/entry/2025/12/25/234359",
-          "publishedOn": "2025-12-25T14:43:59.000Z",
-          "wordCount": 396,
-          "title": "色収差再び",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/8910b1ad85787efa0ec254f7a1a5f17843885c23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251225%2F20251225194942.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/8910b1ad85787efa0ec254f7a1a5f17843885c23/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251225%2F20251225194942.png"
         }
       ]
     },
@@ -1002,21 +987,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/d6982bc6d974eedc83246d6d61b40cdc3c16d1f4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20251225%2F20251225121545.jpg"
-        },
-        {
-          "id": "hatenablog://entry/17179246901336686553",
-          "author": null,
-          "description": "・Z-A\n今週は特にやってた！図鑑完成です……\nで、区切りがついたのでランクマに突入。今シーズンからはまた伝説級が禁止に。まだまだ一般環境のモチベが高いから一旦下がっててくれ！また会おう。ミュウツーは面白かったしな。\nDLCで追加されたポケモンも使用可能に。せっかくなので追加された面々でパーティを組んだ。\n\nガラガラ＠ふといほね HA252 D4\nホネブーメラン / ストーンエッジ / ほのおのパンチ / のろい\nぶっ壊れてる　イカれ火力なのにホーミングする飛び道具まで持ってる\n障害物には要注意\nネギガナイト＠ながねぎ HA252 D4\nスターアサルト / ゴッドバード / リーフブレード / つるぎのまい\n急にイカれた急所で粉砕していく　環境にセグレはじめ氷タイプが多いのでよう刺さる\nリーフブレードを仕込んでいるのでラグにも安心\nバリコオル＠いのちのたま HC252 B4\nフリーズドライ / れいとうビーム / サイコキネシス / めいそう\n↑の2匹で狩りきれないガブとか、あとはナメてかかってきたラグラージを粉砕するスイーパー\n最初はフリドラ、シャドボ、サイキネ、めいそうだったんだけど、シャドボ打つことないです。れいとうビームでOK！\n \n使ってみた感触ですが、まさかの3匹ともMVPの働きです。特にバリコオルがここまで刺さる環境だとは……環境に多い苦手なゴーストといえばシャンデラ、サーフゴー、たまにゲンガー？あとメガアブソルZくらいか。こいつらはガラガラが粉砕します。\n環境に相変わらず多いギャラとガブ、加えてラグラージが参戦したのでフリーズドライがよく刺さります！あれ自分を対象とした範囲技の上にしばらく判定が残るのズルすぎますよ。バリコオルが強いって聞いたらめっちゃワクワクしませんか？俺はしますよ。\n来い、ミアレに……！\nシンプルに氷タイプかつフリドラが使えるポケモンが刺さると思ってます。グレイシアが特に多い。\nあとグレンアルマも強かったです。飛び道具の射程が長い！\n \n・M-1\n面白かった。なんか例年より空気が良いというか、ワイワイやっていきますよって感じでしたね。ピリピリが嫌いってわけじゃないですがこういう年もあっていいね。\nなによりたくろうの優勝が嬉しく納得感がある。\nもちろん贔屓目に見て真空やママタルトも大好きなんですが、一番面白かったのを聞かれるとやっぱり決勝のたくろうかなと。\n嬉しさの中にある。全組売れてくれや！\n \n・すみだのこまり\n\n相関図が更新されたらしい。こいつはずっと面白いですね。\n \n・クリスマス\nインムロボが今年もやってくる～🎶\nImmu Robo is coming again this year~🎶\nImmu Robo torna anche quest'anno~🎶\nImmu Robo revient cette année ~🎶\nImmu Robo kommt dieses Jahr wieder~🎶\nImmu Robo viene de nuevo este año ~ 🎶\nImmu Robo снова появится в этом году~🎶\nImmu Robo 今年又来啦~🎶\n임무로보가 올해도 올거야~🎶\n \n・RiJ\n始まってるの気づかなかった！26日から！！\nwww.twitch.tv\n今、世界樹4のラン見ながら書いてます。3時間コース、これは嬉しい……\n \n・今週の良かった動画\n今週マイリスした動画全然プレビュー出せなくて笑ってる\n下品な年末\n \nwww.nicovideo.jp\nhttps://www.nicovideo.jp/watch/sm45742944\nhttps://www.nicovideo.jp/watch/sm45743594\nhttps://www.nicovideo.jp/watch/sm45742175\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな。\nこれ今年最後の日記だわ！\n \nじゃ！良いお年を！",
-          "link": "https://crabgot.hatenablog.com/entry/2025/12/26/001637",
-          "publishedOn": "2025-12-25T15:16:37.000Z",
-          "wordCount": 504,
-          "title": "【2025年12月-4】バリコオル",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/e10af979bc0718e2debe06db6bf11e07db8f5ba8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20251225%2F20251225234043.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/e10af979bc0718e2debe06db6bf11e07db8f5ba8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20251225%2F20251225234043.png"
         }
       ]
     },
