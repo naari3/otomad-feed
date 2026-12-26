@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-25T23:17:59.125Z</updated>
+    <updated>2026-12-26T04:41:39.749Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[261225]]></title>
+        <id>https://note.com/banfuture9/n/nc5711c92c13e</id>
+        <link href="https://note.com/banfuture9/n/nc5711c92c13e"/>
+        <updated>2026-12-26T01:22:40.000Z</updated>
+        <summary type="html"><![CDATA[・疲れたー。でも早めに帰ったから良かった。
+・3時間Xのおすすめ欄見てたらもう寝る時間になった（超常現象）
+続きをみる]]></summary>
+        <author>
+            <name>B</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[第2回音MAD作者メドレー晒し合作参加者リスト]]></title>
         <id>hatenablog://entry/14729835035357432631</id>
