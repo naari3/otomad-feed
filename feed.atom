@@ -2,10 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-27T08:13:36.533Z</updated>
+    <updated>2026-12-27T15:52:18.993Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[YTPMVのV : 01_曲に合わせた展開を考える]]></title>
+        <id>https://note.com/hadkimi/n/n0a5ac327ccdd</id>
+        <link href="https://note.com/hadkimi/n/n0a5ac327ccdd"/>
+        <updated>2026-12-27T13:36:51.000Z</updated>
+        <summary type="html"><![CDATA[皆さまメリークリスマス（2日遅れ）、葉月味です
+いきなり本題ですが、
+YTPMVの映像作りって、マジで面倒くさい
+続きをみる]]></summary>
+        <author>
+            <name>葉月味</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年良いと思った曲]]></title>
         <id>hatenablog://entry/14729835035360998183</id>
