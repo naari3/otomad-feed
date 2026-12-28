@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-28T00:36:17.207Z</updated>
+    <updated>2026-12-28T07:44:14.135Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[新しくなったUVR6の使い方]]></title>
+        <id>https://ytpmv.info/?p=2160</id>
+        <link href="https://ytpmv.info/how-to-use-uvr6/"/>
+        <updated>2026-12-28T05:11:44.000Z</updated>
+        <summary type="html"><![CDATA[みなさんごきげんよう。まいまいです。今回は、先日アップデートされたUVR（Ultimate Vocal Remover）の使い方について詳しく解説していきます。 UVRとは 改めて説明するまでも無いかとは思いますが、一応 […]
+The post 新しくなったUVR6の使い方 first appeared on YTPMV.info.]]></summary>
+        <author>
+            <name>maimai</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[YTPMVのV : 01_曲に合わせた展開を考える]]></title>
         <id>https://note.com/hadkimi/n/n0a5ac327ccdd</id>
