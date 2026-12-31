@@ -143,21 +143,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/13208692334729894112/17179246901352144838/1770462011"
-        },
-        {
-          "id": "hatenablog://entry/17179246901337768263",
-          "author": null,
-          "description": "上記記事の最後の方で、エクスプレッションライブラリを作るならこんな感じじゃないかというのを書いた。\nそれから色々思索しながら、どういうのがいいのかを探っている。\n以下が経過中。\n\n@scriptをスクリプトを書く人向けに作っているように、これもエクスプレッションを書く人を想定して作っている*1。\n単一のエクスプレッションをコピペするだけで済むだけなら簡単であるが、他のパラメータを参照したり、あるパラメータのエクスプレッション適用前の値を取得するなど、複雑なことをやろうとするとスクリプトを介する必要がある。そういった場合にどうすればスマートになるのか、現状、解は出ていない。\nただそうは言っても、数学だったりアルゴリズムだったりは下界を無視して構築できるし、テキストのスタイルもテキストレイヤーのソーステキストだけで完結させられるので、都合が良い。\nテキストスタイル\nスクリプトではバージョンの24.3、エクスプレッションでは25.0から、文字ごとにスタイルを変更することが可能となった。スクリプトとエクスプレッション、それぞれに利点があるが、エクスプレッションの場合、非破壊的に色々試せるのが一番の魅力である。重ければベイクすればいい。\n使いやすくないと作る意味がないので、複雑性を如何にライブラリ側に閉じ込め、ユーザー側にはいい感じのAPIを提供する必要があるが、そこがやはり一番頭を使う。\n静的\n混植は、文字種によってスタイルを変える操作である。つまり、ある条件を満たしたものに対し、あるスタイルを適用する、というパターンと見なせる。\n\nconst { CharClass, TextStyle } = footage(\"@text.jsx\").sourceData.load();\n\nTextStyle.byCharClass()\n    .rule(CharClass.Hiragana…",
-          "link": "https://atarabi.hateblo.jp/entry/2026/01/01/011844",
-          "publishedOn": "2025-12-31T16:18:44.000Z",
-          "wordCount": 720,
-          "title": "After Effectsのエクスプレッションのライブラリを考える。",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/baebe3154b76627ab2dfc93e13a66c77c1941b5e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251231%2F20251231233123.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/baebe3154b76627ab2dfc93e13a66c77c1941b5e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkareobana%2F20251231%2F20251231233123.png"
         }
       ]
     },
@@ -3036,16 +3021,6 @@
           "wordCount": 2456,
           "title": "26/01/01 徒歩7分は遠い",
           "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/8c93fa9dc9b1ec27ef8599b3043a9e0c3350ba89.png"
-        },
-        {
-          "id": "https://note.com/banfuture9/n/ndc57ed7b5e02",
-          "author": null,
-          "description": "・自覚している自分の弱点に「見栄を張りがち」というのがあって、なかなかこの悪癖は抜くことが難しく、実際自覚していても全然変われていない。\n・この見栄の問題において、これまでは「謙虚にしよう」「素直になろう」と、自分の意思に対して正のベクトルの指針を立てることで対策を試みてきたのだが、実は逆に、「無理をしない」というリミットの設定、負のベクトルの指針を立てた方が効果があるような感触が最近はある。\n・この負の指針の発見については、そもそも「見栄を張る」という現象が「無理をする」の1パターンであると捉えられたことが大きい。\n・こんなことは自明である気もするが、わたしは最近ようやく認識した。自省による虚栄心の解体ばかりに注意を向けていたので、問題がもっと時間的・身体的に制限をかけることで解決するものだとはあまり気付いていなかった。\n続きをみる",
-          "link": "https://note.com/banfuture9/n/ndc57ed7b5e02",
-          "publishedOn": "2025-12-31T21:19:13.000Z",
-          "wordCount": 2258,
-          "title": "25/12/31 無理をしない",
-          "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/95163fc38cb9c7137175a36202771448eef11ffc.png"
         }
       ]
     },
@@ -6083,16 +6058,6 @@
           "publishedOn": "2026-01-05T16:46:48.000Z",
           "wordCount": 581,
           "title": "新年早々なんやねん",
-          "imageUrl": null
-        },
-        {
-          "id": "https://hiiragidono.blog.fc2.com/blog-entry-1393.html",
-          "author": "柊殿",
-          "description": "新年あけましておめでとうございます今年もよろしくおねがいしますちょい早いけどマイクラ初日の出みてきた  本物の初日の出を最後にみたのはいつだろうおみくじはまた末吉でした･･･去年絶ったはずの末吉の呪いふたたびいっそ凶が出てくれたほうが反応に困らなくて良いんだけど内容もなんかふわっとしてるしな  果報は寝て待てってこと？大晦日は友人とじゃんたましたりオブリでゲーム納めしたり酒を飲んだりした恒例でやっている",
-          "link": "https://hiiragidono.blog.fc2.com/blog-entry-1393.html",
-          "publishedOn": "2025-12-31T20:03:14.000Z",
-          "wordCount": 583,
-          "title": "あけおめ2026",
           "imageUrl": null
         }
       ]
