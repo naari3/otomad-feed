@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-30T21:48:23.249Z</updated>
+    <updated>2026-12-31T02:09:25.084Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[淫夢について説明していて思ったこと]]></title>
+        <id>https://anond.hatelabo.jp/20261231085105</id>
+        <link href="https://anond.hatelabo.jp/20261231085105"/>
+        <updated>2026-12-30T23:51:06.000Z</updated>
+        <summary type="html"><![CDATA[淫夢に限らず、東方と...]]></summary>
+        <author>
+            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年まとめ]]></title>
         <id>hatenablog://entry/14729835035363451185</id>
@@ -8765,83 +8775,6 @@ TextStyle.byCharClass()
     .rule(CharClass.Hiragana…]]></summary>
         <author>
             <name>Atarabi-Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[音MAD作者四角の、2025年の最後]]></title>
-        <id>https://note.com/fourangle/n/n0db331bc46a5</id>
-        <link href="https://note.com/fourangle/n/n0db331bc46a5"/>
-        <updated>2025-12-31T13:55:41.000Z</updated>
-        <summary type="html"><![CDATA[2025年、ついに終わります。振り返れば、自分は音MAD界隈に一番触れなかった年になってしまいました。その上でも音EXPO韓国館と言うそれなりの規模の生配信企画を無事に終えましたが、やっぱ音MAD作者として「生きてる」ことを証明できる「個人作」で全く成果が出来ていないことは間違いなく反省点です。
-その代わりに、自分のライフスタイルと人生観は人生最大に変化した年になりました。もう音MAD作者を越えて動画製作者としての一歩に恐れず、色んなことに挑戦する一年となり、去年ぐらいの自分だったら想像も出来ない作業を沢山やってしまいました。ゆってそんな大金を稼いだわけではないですが、未来への踏み台だとしたら逆にオーバーアチーブメントかもしれません。
-続きをみる]]></summary>
-        <author>
-            <name>四角</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2025年5選]]></title>
-        <id>hatenablog://entry/17179246901338837351</id>
-        <link href="https://kotsurend.hatenablog.com/entry/2025/12/31/203733"/>
-        <updated>2025-12-31T11:37:33.000Z</updated>
-        <summary type="html"><![CDATA[去年の
-特に聞いていないので適当！
- 
- 
-1.Moron Police / King Among Kittens
-
-ノルウェーのバンドMoron Policeの3rdアルバムより。
-前作のキャッチーさはそのままにプログレッシブな側面も見せる。
-組曲?Pachinkoなど日本に対する文化へのリスペクトを感じる。
- 
-2.Neural Glitch / Convinced To Obey
-
-再生数少なくない？
-アメリカのメタルらしいけどそれにメタルというジャンルでは収まらないサウンドメイク。
- 
-3.kurayamisaka / metro
-
-シューゲイザー関連を調べているうちに知りました。
-界隈では話題になった1stアルバム。
- 
-4.星野源 / Glitch
-
-日本人のアーティストだそうです。
- 
-5.Igorrr / ADHD
- 
-フランスのバンドIgorrrの五年ぶりのアルバム。
-相変わらずぶっ飛んでいて素敵。]]></summary>
-        <author>
-            <name>コツコツだらだら</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[最近13]]></title>
-        <id>https://note.com/ecolidelvsvc11/n/n8127b35d5444</id>
-        <link href="https://note.com/ecolidelvsvc11/n/n8127b35d5444"/>
-        <updated>2025-12-31T11:35:27.000Z</updated>
-        <summary type="html"><![CDATA[どうも。愛に生きる音MAD作者、大腸菌デリバリーサービスです。
-今年もありがとうございました。
-来年は音MAD作者としての活動が少なくなると思いますが、何卒よろしくお願い致します。
-
-
-続きをみる]]></summary>
-        <author>
-            <name>ティラノサウルスのぼんじり</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2025年ラストnoteはコミケ旅について]]></title>
-        <id>https://note.com/dou_akagane_cu/n/nabcdcd8cdfdd</id>
-        <link href="https://note.com/dou_akagane_cu/n/nabcdcd8cdfdd"/>
-        <updated>2025-12-31T11:04:06.000Z</updated>
-        <summary type="html"><![CDATA[こんにちは、あかがねです。
-2025年ラストnoteは、初参加のコミケについてです。
-コミケはオタクイベントですが地上波ニュースになるほどの一大イベント、アニメや漫画の世界でもオタクキャラは大体行ってます。
-続きをみる]]></summary>
-        <author>
-            <name>あかがね</name>
         </author>
     </entry>
     <entry>
