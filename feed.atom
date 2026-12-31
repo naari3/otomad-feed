@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2026-12-31T18:24:20.175Z</updated>
+    <updated>2026-12-31T23:59:51.047Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[あけおめ2027]]></title>
+        <id>https://hiiragidono.blog.fc2.com/blog-entry-1446.html</id>
+        <link href="https://hiiragidono.blog.fc2.com/blog-entry-1446.html"/>
+        <updated>2026-12-31T21:40:37.000Z</updated>
+        <summary type="html"><![CDATA[あけましておめでとうございます今年もクソブログをやっていくわよ大晦日はゲーム納めにヴァーレントゥーガやってたんだけど年内に終わらず年越して即SEKIROはじめて終わったのが朝5時という幸先悪い感じに･･･年々下手になってて辛い  これが歳なのかお蝶殿以外すべてのボスに負けたよ火牛なんか20回以上死んだぜ馬鹿野郎がまあクリアできてよかったリアルじゃまだ真っ暗だけどマイクラ初日の出2027年末年始は友人たちとマイクラや]]></summary>
+        <author>
+            <name>柊殿</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026年振り返り]]></title>
         <id>hatenablog://entry/14729835035361144600</id>
@@ -8803,18 +8813,6 @@ www.nicovideo.jp
 今年もよろしくね！じゃ！]]></summary>
         <author>
             <name>なんて巨大なカニゴット</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[26/01/01 徒歩7分は遠い]]></title>
-        <id>https://note.com/banfuture9/n/n1df30c512610</id>
-        <link href="https://note.com/banfuture9/n/n1df30c512610"/>
-        <updated>2026-01-01T10:40:07.000Z</updated>
-        <summary type="html"><![CDATA[・元日は母方の実家に集まる。祖父はかなり前に亡くなり、祖母はパワフルなおばあちゃんだったが、昨年体調を崩し、今日久々に会ったら車椅子だった。しかし会話は普通にすることができ、色々と話すことができたので良かった。
-・親戚の集まりが一番僕のボケが通るなと毎年思う。僕の冗談は僕をよく知っている場合にしか通用しないものが多いため、こういう場だと気兼ねなく適当なことを言えるのだろう。
-続きをみる]]></summary>
-        <author>
-            <name>B</name>
         </author>
     </entry>
     <entry>
