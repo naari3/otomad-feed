@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2027-01-02T02:30:18.542Z</updated>
+    <updated>2027-01-02T09:54:57.959Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
@@ -8710,33 +8710,6 @@ VRChat
 また、アバターというものに手を出せたのもでかい。とある事情で、なんらかのキャラを自分のアイコンとして設定することに恐怖の念を抱いていた(VRChatに限らず)。…]]></summary>
         <author>
             <name>名有りさんの日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ねじれの位置]]></title>
-        <id>https://note.com/no_produce/n/n74b14e7a8630</id>
-        <link href="https://note.com/no_produce/n/n74b14e7a8630"/>
-        <updated>2026-01-02T16:50:47.000Z</updated>
-        <summary type="html"><![CDATA[ニコニコ動画の各視聴ページで実行すると、URLのIDを基にニコニコチャート、ニコログ、公開マイリスト一覧の対応したページを一括で表示してくれるブックマークレートです
-(ブックマークレートの使い方は割愛します、各自で検索ください……)
-個人用ツールとして、geminiに作ってもらったコードです
-自分にはプログラミングの知識がなくて修正、整形がちゃんと出来ていないので粗があると思います
-実際に使用して何か問題が起きても責任が取れません！すみません！自己責任でご使用ください
-続きをみる]]></summary>
-        <author>
-            <name>担当無し</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[26/01/02 象さんのスツール]]></title>
-        <id>https://note.com/banfuture9/n/n813cc33f911f</id>
-        <link href="https://note.com/banfuture9/n/n813cc33f911f"/>
-        <updated>2026-01-02T14:58:36.000Z</updated>
-        <summary type="html"><![CDATA[・『ブラック・クランズマン』を見た。スパイク・リーの映画を見たことがなかったのだが、『NOPE/ノープ』とか『ジャンゴ 繋がれざる者』とか『罪人たち』が好きなのに、「ブラック・ムービーの旗手」とも評されるスパイク・リーの映画を見たことが無いのはおかしいと常々思っており、ようやく見ることができた。
-・U-NEXTで見た。配信で映画を見る時は、デュアルモニターの片方の電源を落とし、一つのモニターにフルスクリーン表示してから見るようにしている。ながら見はしない。
-続きをみる]]></summary>
-        <author>
-            <name>B</name>
         </author>
     </entry>
     <entry>
