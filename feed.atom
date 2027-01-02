@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/otomad-feed/index.html</id>
     <title>otomad-feed</title>
-    <updated>2027-01-02T09:54:57.959Z</updated>
+    <updated>2027-01-02T16:46:16.785Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/otomad-feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/otomad-feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[■]]></title>
+        <id>https://anond.hatelabo.jp/20270102211033</id>
+        <link href="https://anond.hatelabo.jp/20270102211033"/>
+        <updated>2027-01-02T12:10:33.000Z</updated>
+        <summary type="html"><![CDATA[ILLITの音楽的良さがあ...]]></summary>
+        <author>
+            <name>「音MAD」を含む日記 - はてな匿名ダイアリー</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[あけおめ2027]]></title>
         <id>https://hiiragidono.blog.fc2.com/blog-entry-1446.html</id>
